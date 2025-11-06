@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff:
+*.log
+staticfiles/
+media/
+
+# Python virtualenv
+.env
+.venv
+venv/
+ENV/
+
+# Migrations
+*/migrations/*
+!*/migrations/__init__.py
+
+# Local settings
+.env.local
+.env.*.local
+
+# SQLite database
+*.sqlite3
